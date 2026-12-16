@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../parallax-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "c9c0e9b",
+  "objective": "Close the gaps the 2026-12-16 fleet standards audit found in this repo: declared product class, a root context index, the README glyphs and internal markers, the blank 2026-11-23 handoff, and a lint that gates the land so the partial-TDD declaration is true.",
+  "owned_paths": [
+    "tools",
+    "tests",
+    "CONTEXT.md",
+    "README.md",
+    ".intent/INTENT.md",
+    ".gitignore",
+    ".agents/repository-policy.json",
+    ".agents/handoffs/2026-11-23-claude-site-wording-2026-11-23.md"
+  ],
+  "started": "2026-12-16T12:37:01-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:40:14-05:00"
+}

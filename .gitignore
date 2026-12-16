@@ -4,3 +4,6 @@
 # Intent session.end shards (one per machine, written by the session-end hook).
 # Nothing in this repo reads them; ignored so the primary and worktrees never churn (2026-10-02).
 .intent/events/events.*.jsonl
+
+# Python bytecode written when the lint and its tests run (tools/, tests/).
+__pycache__/
